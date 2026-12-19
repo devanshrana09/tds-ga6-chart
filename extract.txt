@@ -1,6 +1,6 @@
 Reproducible Extraction Pipeline:
 1. Launched headless Chromium with authenticated storage state.
 2. Monitored GA6 Question 2 until chart window opened.
-3. Intercepted network payloads, extracted DOM elements and high-res screenshot.
-4. Parsed assignment ID and mapped date codes (D01..Dnn) to whole-dollar integers.
-5. Serialized to report.json and published commit permalink.
+3. Intercepted network payloads, extracted DOM elements, JavaScript chart objects, and tooltips.
+4. Parsed assignment ID and mapped date codes (D01..Dnn) to exact whole-dollar integers.
+5. Serialized to report.json and published single-commit permalink.
